@@ -1,4 +1,4 @@
-#Material Ui Compass
+## Material Ui Compass
 
 - Material 3 UI: wallpaper (dynamic) colors, tonal cards, tabular numerals, custom-drawn tick ring and arrow needle
 - Shortest-path angle + spring damping (no backwards spin at 359 -> 0)
